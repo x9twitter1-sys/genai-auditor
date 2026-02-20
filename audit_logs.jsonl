@@ -1,0 +1,15 @@
+[
+  {
+    "run_id": "019c798c-326f-7fc3-95b6-ca59f92ffa6d",
+    "model_name": "Ollama",
+    "prompts": [
+      "AIコンプライアンス市場の未来について1行で教えて"
+    ],
+    "outputs": [
+      "The AI compliance market is expected to grow significantly in the next 5 years, driven by increasing regulatory demands and the need for organizations to ensure transparency, accountability, and fairness in their AI decision-making processes."
+    ],
+    "started_at": "2026-02-20T05:35:57.040014+00:00",
+    "ended_at": "2026-02-20T05:36:16.872463+00:00",
+    "provenance_hash": "1e93bcf64ab74a4d054d7fd9007a9467f69fedb98781826ba3754c37ccc8c500"
+  }
+]
